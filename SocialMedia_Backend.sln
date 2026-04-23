@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.37203.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialMedia_Backend", "SocialMedia_Backend\SocialMedia_Backend.csproj", "{1C9D3B28-01C2-4A14-96DD-3CA3BDF1AE81}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialMedia.Application", "SocialMedia.Application\SocialMedia.Application.csproj", "{B779D859-4F7C-4F71-8C9D-9FA184110D91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialMedia.Repository", "SocialMedia.Repository\SocialMedia.Repository.csproj", "{2BD807EC-5B9C-47BB-9325-F3928621F757}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{1C9D3B28-01C2-4A14-96DD-3CA3BDF1AE81}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1C9D3B28-01C2-4A14-96DD-3CA3BDF1AE81}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1C9D3B28-01C2-4A14-96DD-3CA3BDF1AE81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B779D859-4F7C-4F71-8C9D-9FA184110D91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B779D859-4F7C-4F71-8C9D-9FA184110D91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B779D859-4F7C-4F71-8C9D-9FA184110D91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B779D859-4F7C-4F71-8C9D-9FA184110D91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BD807EC-5B9C-47BB-9325-F3928621F757}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BD807EC-5B9C-47BB-9325-F3928621F757}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BD807EC-5B9C-47BB-9325-F3928621F757}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BD807EC-5B9C-47BB-9325-F3928621F757}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
