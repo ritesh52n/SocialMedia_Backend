@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using SocialMedia.Repository.Entity;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,5 +13,6 @@ namespace SocialMedia.Repository.DataContext
         public DatabaseContext(DbContextOptions<DatabaseContext> options) : base(options)
         {
         }
+        public DbSet<User> Users { get; set; }
     }
 }
